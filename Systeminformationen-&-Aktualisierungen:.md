@@ -1,4 +1,4 @@
-## Wie aktualisiere ich die angezeigten System Infos?
+## v1.8.3 Preview:
 
-
-Die Systeminformationen werden in regelmäßigen Intervallen automatisch aktualisiert. Sie können die Aktualisierungsrate in den 'Optionen' anpassen, sobald diese Funktion verfügbar ist.
+* VCore Erkennung und Implantation in die bestehende Temperatur Logik.
+* CPU Fan Erkennung Details + RPM, inklusive Steuerung Möglichkeiten und Kombination mit den ermittelten Temp. Werten aus der SQL um eine effektive Lüfter Lösung anbieten zu können (bei X Temp Point / Lüfter hoch oder runter).
